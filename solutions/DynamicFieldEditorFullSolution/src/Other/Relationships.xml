@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_jts_dynamicfielddemo" />
+  <EntityRelationship Name="jts_category_categoryfield" />
+  <EntityRelationship Name="jts_category_dynamicfielddemo" />
+  <EntityRelationship Name="jts_category_dynamicfielddemo_example1" />
+  <EntityRelationship Name="jts_category_dynamicfielddemo_example2" />
+  <EntityRelationship Name="jts_category_dynamicfielddemo_example3" />
+  <EntityRelationship Name="jts_category_dynamicfielddemo_example4" />
+  <EntityRelationship Name="lk_jts_category_createdby" />
+  <EntityRelationship Name="lk_jts_category_modifiedby" />
+  <EntityRelationship Name="lk_jts_categoryfield_createdby" />
+  <EntityRelationship Name="lk_jts_categoryfield_modifiedby" />
+  <EntityRelationship Name="lk_jts_dynamicfielddemo_createdby" />
+  <EntityRelationship Name="lk_jts_dynamicfielddemo_modifiedby" />
+  <EntityRelationship Name="organization_jts_category" />
+  <EntityRelationship Name="organization_jts_categoryfield" />
+  <EntityRelationship Name="owner_jts_dynamicfielddemo" />
+  <EntityRelationship Name="team_jts_dynamicfielddemo" />
+  <EntityRelationship Name="user_jts_dynamicfielddemo" />
+</EntityRelationships>

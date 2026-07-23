@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{207ed107-7677-4963-90ce-5bf4eb30a8ab}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="tab_general" verticallayout="true" id="{19BDC2EB-9254-4768-B691-943E05AD70BC}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{05F9C23D-6FB9-4187-A0F3-ABF85013D0AF}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{539E0CD1-CD41-4F64-97FE-33396846C740}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="jts_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="jts_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{845AF745-6F05-4F71-816B-91F34C3D20E8}">
+                        <labels>
+                          <label description="Category" languagecode="1033" />
+                        </labels>
+                        <control id="jts_category" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jts_category" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{06A10AAE-E395-4FE9-B494-13EF9A9042CC}">
+                        <labels>
+                          <label description="Field Type" languagecode="1033" />
+                        </labels>
+                        <control id="jts_fieldtype" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="jts_fieldtype" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{DCB0AF80-E5DC-4C34-8436-67B0495F3693}">
+                        <labels>
+                          <label description="Required" languagecode="1033" />
+                        </labels>
+                        <control id="jts_required" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="jts_required" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8EE01C60-BFE7-4893-B782-A8312918E199}">
+                        <labels>
+                          <label description="Options" languagecode="1033" />
+                        </labels>
+                        <control id="jts_options" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_options" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{D399B4BD-39C3-4135-875D-618AF66281B5}">
+                        <labels>
+                          <label description="Field Key" languagecode="1033" />
+                        </labels>
+                        <control id="jts_fieldkey" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="jts_fieldkey" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

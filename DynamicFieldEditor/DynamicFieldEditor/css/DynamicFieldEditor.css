@@ -1,0 +1,50 @@
+.jts-dynamic-field-editor {
+    font-family: var(--fontFamilyBase);
+    color: var(--colorNeutralForeground1);
+    container-type: inline-size;
+}
+
+.jts-dynamic-field-editor__grid {
+    display: grid;
+    grid-template-columns: repeat(var(--jts-column-count, 2), minmax(0, 1fr));
+    gap: 12px 16px;
+}
+
+.jts-dynamic-field-editor__field--wide {
+    grid-column: 1 / -1;
+}
+
+/* Fluent's Input/Textarea/Select size to their content by default - they don't automatically
+   stretch to fill a grid cell the way a plain block element would, so every control that should
+   fill its cell gets this explicitly. */
+.jts-dynamic-field-editor__control {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* The configured column count wins by default. Only collapse further once a column would drop
+   below a usable width - this must stay narrower than any real form cell, so it only fires on
+   genuinely tiny containers instead of silently overriding the configured value everywhere. */
+@container (max-width: 320px) {
+    .jts-dynamic-field-editor__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.jts-dynamic-field-editor--empty,
+.jts-dynamic-field-editor--status {
+    padding: 8px 0;
+    color: var(--colorNeutralForeground3);
+}
+
+.jts-dynamic-field-editor__date-input {
+    font-family: var(--fontFamilyBase);
+    font-size: var(--fontSizeBase300);
+    color: var(--colorNeutralForeground1);
+    background-color: var(--colorNeutralBackground1);
+    border: 1px solid var(--colorNeutralStroke1);
+    border-radius: var(--borderRadiusMedium);
+    padding: 5px 8px;
+    height: 32px;
+    box-sizing: border-box;
+}

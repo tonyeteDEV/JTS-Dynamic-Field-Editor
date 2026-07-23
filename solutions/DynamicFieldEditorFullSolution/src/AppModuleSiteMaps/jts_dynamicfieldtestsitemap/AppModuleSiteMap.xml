@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>jts_dynamicfieldtestsitemap</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap>
+    <Area Id="jts_area_dynamicfields" ShowGroups="true" Title="Dynamic Fields">
+      <Group Id="jts_group_configuration" Title="Configuration">
+        <SubArea Id="jts_subarea_category" Entity="jts_category" Title="Categories" />
+        <SubArea Id="jts_subarea_categoryfield" Entity="jts_categoryfield" Title="Category Fields" />
+      </Group>
+      <Group Id="jts_group_testing" Title="Testing">
+        <SubArea Id="jts_subarea_demo" Entity="jts_dynamicfielddemo" Title="Dynamic Field Demos" />
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="Dynamic Field Test App" languagecode="1033" />
+  </LocalizedNames>
+</AppModuleSiteMap>

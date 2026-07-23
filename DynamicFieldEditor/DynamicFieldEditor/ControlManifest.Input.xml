@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="JTSolutions" constructor="DynamicFieldEditor" version="2.0.2" display-name-key="Dynamic Field Editor" description-key="Renders the active fields configured for the selected Category and stores the entered values as JSON." control-type="standard">
+    <external-service-usage enabled="false">
+    </external-service-usage>
+
+    <property name="jsonValue" display-name-key="Field Values" description-key="Multiline text column that stores the dynamic field values as JSON." of-type="Multiple" usage="bound" required="true" />
+    <property name="displayValue" display-name-key="Field Summary" description-key="Multiline text column containing a readable field and value summary for forms and views." of-type="Multiple" usage="bound" required="false" />
+    <property name="category" display-name-key="Category" description-key="Lookup column used to select the Category." of-type="Lookup.Simple" usage="bound" required="true" />
+
+    <property name="fieldDefinitionTable" display-name-key="Field definition table" description-key="Logical name of the Category Field table." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_categoryfield" />
+    <property name="fieldDefinitionPrimaryIdColumn" display-name-key="Field definition primary ID" description-key="Logical name of the Category Field primary key." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_categoryfieldid" />
+    <property name="categoryLookupColumn" display-name-key="Category lookup column" description-key="Logical name of the Category lookup on the Category Field table." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_category" />
+    <property name="nameColumn" display-name-key="Field label column" description-key="Logical name of the field label column." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_name" />
+    <property name="fieldKeyColumn" display-name-key="Field key column" description-key="Logical name of the autonumber used as the stable field reference." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_fieldkey" />
+    <property name="typeColumn" display-name-key="Field type column" description-key="Logical name of the Choice column: Boolean=1, Text=2, MultilineText=3, Options=4, Number=5, Date=6." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_fieldtype" />
+    <property name="requiredColumn" display-name-key="Required column" description-key="Logical name of the Yes/No column that marks a field as required." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_required" />
+    <property name="optionsColumn" display-name-key="Options column" description-key="Logical name of the multiline text column containing one id=label option per line." of-type="SingleLine.Text" usage="input" required="false" default-value="jts_options" />
+    <property name="columnCount" display-name-key="Column count" description-key="Number of columns to lay fields out in. Automatically reduced on narrow forms regardless of this value." of-type="Whole.None" usage="input" required="false" default-value="2" />
+
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="css/DynamicFieldEditor.css" order="1" />
+    </resources>
+
+    <feature-usage>
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>

@@ -1,0 +1,6 @@
+{
+  "tenantId": "<your-azure-ad-tenant-id>",
+  "applicationId": "<your-app-registration-client-id>",
+  "clientSecret": "<your-app-registration-client-secret>",
+  "orgUrl": "https://your-org.crm.dynamics.com"
+}

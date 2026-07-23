@@ -1,0 +1,463 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{99fa924a-9883-4a04-a956-73ca89f468aa}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="tab_col1" verticallayout="true" id="{99C6F1A6-913F-4842-8F60-B713CD226CC6}" IsUserDefined="1">
+          <labels>
+            <label description="1 Column" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{8A035E66-CD41-4B38-B826-2FAAFCE615D3}">
+                  <labels>
+                    <label description="1 Column" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{71511024-3CD4-493A-B332-665E50D453A1}">
+                        <labels>
+                          <label description="Example Category" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplecategory1" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jts_examplecategory1" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0437E976-2989-4F0E-8167-3FB210828696}" showlabel="false">
+                        <labels>
+                          <label description="Field Values" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson1" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="jts_examplejson1" disabled="false" uniqueid="{9F0AEFA2-B7EF-41AE-80AE-076B68B427F1}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2A2B3C01-0000-4001-8001-000000000000}">
+                  <labels>
+                    <label description="Stored Values" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1A2B3C01-0001-4001-8001-000000000001}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Stored JSON (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson1_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_examplejson1" disabled="true" />
+                      </cell>
+                      <cell id="{1A2B3C01-0002-4001-8001-000000000002}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Field Summary (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_exampledisplay1_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_exampledisplay1" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="tab_col2" verticallayout="true" id="{BB93AE6A-E21B-4AE7-8226-2C44B2069CB1}" IsUserDefined="1">
+          <labels>
+            <label description="2 Columns" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{5292DC43-D859-4BA6-862D-04425CFCE8D1}">
+                  <labels>
+                    <label description="2 Columns" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{6730D991-C929-418D-858C-77F74304167C}">
+                        <labels>
+                          <label description="Example Category" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplecategory2" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jts_examplecategory2" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{C5CABA5D-2585-46A6-8DA7-9CCD58A82575}" showlabel="false">
+                        <labels>
+                          <label description="Field Values" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson2" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="jts_examplejson2" disabled="false" uniqueid="{68CFD450-D2B0-465C-8409-7D95A00F0AE3}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2A2B3C02-0000-4001-8001-000000000000}">
+                  <labels>
+                    <label description="Stored Values" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1A2B3C02-0001-4001-8001-000000000001}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Stored JSON (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson2_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_examplejson2" disabled="true" />
+                      </cell>
+                      <cell id="{1A2B3C02-0002-4001-8001-000000000002}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Field Summary (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_exampledisplay2_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_exampledisplay2" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="tab_col3" verticallayout="true" id="{9B80C9C3-D44C-4460-8B56-454CB67DE22D}" IsUserDefined="1">
+          <labels>
+            <label description="3 Columns" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{ED3455FB-DC34-4A5C-9616-5DB7A5A9040C}">
+                  <labels>
+                    <label description="3 Columns" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8B4F9DF6-611A-4638-8C77-ED5E3516918A}">
+                        <labels>
+                          <label description="Example Category" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplecategory3" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jts_examplecategory3" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4E10AC19-DAEB-470D-B284-652B495EE29F}" showlabel="false">
+                        <labels>
+                          <label description="Field Values" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson3" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="jts_examplejson3" disabled="false" uniqueid="{DEF5226C-2CA7-4E6D-8B9B-E5484A7E2DBF}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2A2B3C03-0000-4001-8001-000000000000}">
+                  <labels>
+                    <label description="Stored Values" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1A2B3C03-0001-4001-8001-000000000001}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Stored JSON (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson3_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_examplejson3" disabled="true" />
+                      </cell>
+                      <cell id="{1A2B3C03-0002-4001-8001-000000000002}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Field Summary (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_exampledisplay3_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_exampledisplay3" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab name="tab_col4" verticallayout="true" id="{071A2D85-0A3C-4F7F-A6B0-B60749A9B954}" IsUserDefined="1">
+          <labels>
+            <label description="4 Columns" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{37CD6799-7138-4F32-8EC6-D4280A210518}">
+                  <labels>
+                    <label description="4 Columns" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{CC809EAA-7C63-455E-83E8-696960C68FED}">
+                        <labels>
+                          <label description="Example Category" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplecategory4" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jts_examplecategory4" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{AE82AA52-35AB-4E73-B90F-70EB0D1B5FA0}" showlabel="false">
+                        <labels>
+                          <label description="Field Values" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson4" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="jts_examplejson4" disabled="false" uniqueid="{43F7E362-B4AE-4622-8306-6F7237EF51F9}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{2A2B3C04-0000-4001-8001-000000000000}">
+                  <labels>
+                    <label description="Stored Values" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{1A2B3C04-0001-4001-8001-000000000001}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Stored JSON (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_examplejson4_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_examplejson4" disabled="true" />
+                      </cell>
+                      <cell id="{1A2B3C04-0002-4001-8001-000000000002}" showlabel="true" rowspan="4">
+                        <labels>
+                          <label description="Field Summary (read-only)" languagecode="1033" />
+                        </labels>
+                        <control id="jts_exampledisplay4_readonly" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="jts_exampledisplay4" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <controlDescriptions>
+        <controlDescription forControl="{9F0AEFA2-B7EF-41AE-80AE-076B68B427F1}">
+          <customControl id="{E0DECE4B-6FC8-4A8F-A065-082708572369}">
+            <parameters>
+              <datafieldname>jts_examplejson1</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson1</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay1</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory1</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">1</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson1</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay1</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory1</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">1</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson1</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay1</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory1</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">1</columnCount>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{68CFD450-D2B0-465C-8409-7D95A00F0AE3}">
+          <customControl id="{E0DECE4B-6FC8-4A8F-A065-082708572369}">
+            <parameters>
+              <datafieldname>jts_examplejson2</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson2</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay2</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory2</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">2</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson2</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay2</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory2</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">2</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson2</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay2</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory2</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">2</columnCount>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{DEF5226C-2CA7-4E6D-8B9B-E5484A7E2DBF}">
+          <customControl id="{E0DECE4B-6FC8-4A8F-A065-082708572369}">
+            <parameters>
+              <datafieldname>jts_examplejson3</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson3</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay3</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory3</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">3</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson3</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay3</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory3</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">3</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson3</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay3</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory3</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">3</columnCount>
+            </parameters>
+          </customControl>
+        </controlDescription>
+        <controlDescription forControl="{43F7E362-B4AE-4622-8306-6F7237EF51F9}">
+          <customControl id="{E0DECE4B-6FC8-4A8F-A065-082708572369}">
+            <parameters>
+              <datafieldname>jts_examplejson4</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson4</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay4</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory4</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">4</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson4</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay4</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory4</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">4</columnCount>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="jts_JTSolutions.DynamicFieldEditor">
+            <parameters>
+              <jsonValue type="Multiple">jts_examplejson4</jsonValue>
+              <displayValue type="Multiple">jts_exampledisplay4</displayValue>
+              <category type="Lookup.Simple">jts_examplecategory4</category>
+              <fieldDefinitionTable type="SingleLine.Text" static="true">jts_categoryfield</fieldDefinitionTable>
+              <fieldDefinitionPrimaryIdColumn type="SingleLine.Text" static="true">jts_categoryfieldid</fieldDefinitionPrimaryIdColumn>
+              <categoryLookupColumn type="SingleLine.Text" static="true">jts_category</categoryLookupColumn>
+              <nameColumn type="SingleLine.Text" static="true">jts_name</nameColumn>
+              <fieldKeyColumn type="SingleLine.Text" static="true">jts_fieldkey</fieldKeyColumn>
+              <typeColumn type="SingleLine.Text" static="true">jts_fieldtype</typeColumn>
+              <requiredColumn type="SingleLine.Text" static="true">jts_required</requiredColumn>
+              <optionsColumn type="SingleLine.Text" static="true">jts_options</optionsColumn>
+              <columnCount type="Whole.None" static="true">4</columnCount>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>
